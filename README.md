@@ -16,6 +16,7 @@ Skills in this repo live under `./skills`, each self-contained in its own folder
 Unstable work lives under `./skills/experimental/<skill-name>/` with the same `SKILL.md` + `README.md` layout.
 
 # Skill Sets
+- [Essential Frontend](./skills/essential-frontend) — Frontend development, visual refinement, and UX audits with component research and browser checks.
 - [./skills](./skills): Necessity skills (each skill: `SKILL.md` + `README.md`)
 - [./skills/experimental](./skills/experimental): Experimental staging area
 - [./spec](./spec): The Agent Skills specification
@@ -38,6 +39,11 @@ Then, to install a specific set of skills:
 Alternatively, directly install the Plugin via:
 ```
 /plugin install example-skills@necessity-agent-skills
+```
+
+Install Essential Frontend on its own:
+```
+/plugin install essential-frontend@necessity-agent-skills
 ```
 
 ## Claude.ai

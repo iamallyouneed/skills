@@ -17,6 +17,15 @@
       "skills": [
         "./skills/example-skill"
       ]
+    },
+    {
+      "name": "essential-frontend",
+      "description": "Build, refine, and audit frontend interfaces with component UX evidence and browser checks",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/essential-frontend"
+      ]
     }
   ]
 }
